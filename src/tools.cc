@@ -57,7 +57,7 @@ Topology makeTopology(omnetpp::cTopology &topology) {
             link.remoteInterfaceName = getGateName(remoteGate);
             link.datarate = localGate->getTransmissionChannel()->par("datarate").doubleValue();
             link.delay = localGate->getTransmissionChannel()->par("delay").doubleValue();
-            EV_INFO << " adding link from " << link.localNodeName << " to " << link.remoteNodeName << std::endl;
+            EV_DEBUG << " adding link from " << link.localNodeName << " to " << link.remoteNodeName << std::endl;
             result.addLink(link);
         }
     }

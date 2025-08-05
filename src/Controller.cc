@@ -44,7 +44,7 @@ void Controller::handleMessage(cMessage *msg) {
         state.logTunnelDescription(appDescription);
 
         Topology topology = makeTopologyFromCurrentNetwork();
-        Tunnel tunnel = optimization(topology, state.getTunnels(), appDescription);
+        Tunnel tunnel = optimization(topology, state.getTunnels(), appDescription.request);
         tunnel.setPeriod(&app->par("sendInterval"));
         addMulticastGroup(this, tunnel, appDescription.destAddresses);
 

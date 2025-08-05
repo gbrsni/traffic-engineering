@@ -17,6 +17,6 @@ struct AdjustmentResult {
 
 std::vector<AdjustmentResult> adjustment(std::vector<Tunnel> &tunnels);
 
-Tunnel optimization(const Topology &topology, std::vector<Tunnel> &tunnels, const AppDescription &app);
+Tunnel optimization(const Topology &topology, std::vector<Tunnel> &tunnels, const MulticastRequest &app);
 
 } // namespace TrafficEngineering
